@@ -8,8 +8,8 @@ pipelines take it from there — evaluate in `MLOPS_QA`, then deploy to
 `MLOPS_PROD`. No human holds the QA or PROD roles; only the pipelines write
 there, authenticating with Workload Identity Federation (OIDC).
 
-The detailed walkthrough behind this repo is on Medium:
-[Ship ML Models on Snowflake the Way You Ship Code](BLOG_POST_URL). <!-- TODO: replace with the published URL -->
+The detailed walkthrough behind this repo is available on the Snowflake Developer Blog:
+[Ship ML Models on Snowflake the Way You Ship Code](https://www.snowflake.com/en/developers/blog/git-driven-ml-model-promotion-snowflake/).
 
 <!-- GitHub renders the mermaid block below; Azure Repos only shows the image above. -->
 
